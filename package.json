@@ -4,15 +4,33 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && next export",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
+    "@emotion/react": "^11.10.6",
+    "@emotion/styled": "^11.10.6",
+    "@fontsource/roboto": "^4.5.8",
+    "@mui/base": "^5.0.0-alpha.127",
+    "@mui/icons-material": "^5.11.16",
+    "@mui/material": "^5.12.1",
+    "@mui/styled-engine-sc": "^5.12.0",
+    "@splidejs/react-splide": "^0.7.12",
+    "bootstrap": "^5.2.3",
     "eslint": "8.38.0",
     "eslint-config-next": "13.3.0",
+    "jquery": "^3.6.4",
+    "material-ui-popup-state": "^5.0.8",
     "next": "13.3.0",
+    "popper.js": "^1.16.1",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-bootstrap": "^2.7.4",
+    "react-dom": "18.2.0",
+    "react-router-dom": "^6.10.0",
+    "react-slick": "^0.29.0",
+    "react-spring": "^9.7.1",
+    "slick-carousel": "^1.8.1",
+    "styled-components": "^5.3.9"
   }
 }
