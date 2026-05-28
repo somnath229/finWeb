@@ -7,7 +7,7 @@ const nextConfig = {
     unoptimized: true,
   }, 
   eslint:{
-    ignoreFuringBuilds:true,
+    ignoreDuringBuilds:true,
   }
 
 }
